@@ -5,6 +5,10 @@
 
 # Voordat we beginnen, het codebestand compleet.py moet niet gewijzigd of veranderd worden. Zonder werkt de main en de branches bestanden niet.
 
+# BELANGRIJK!!! 
+# Om het spel via main te runnen, moet je het compleet branch open hebben staan. Het is ons niet gelukt om te achterhalen waarom. 
+# Wel zijn we achter gekomen dat het hierdoor werkt.
+
 
 # Spelregels
 
